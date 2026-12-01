@@ -13,7 +13,7 @@ const HeaderCom = () => {
                 </div>
 
                 <div className="MENU">
-                    <h1>menu</h1>
+                    <h1>MENU</h1>
                 </div>
 
                 <div className="btn">
